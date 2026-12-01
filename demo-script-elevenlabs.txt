@@ -1,0 +1,40 @@
+ARZI PRODUCT DEMO — ELEVENLABS VOICEOVER
+Target length: 60–75 seconds
+Voice direction: Warm, clear Indian English; calm and reassuring. Moderate pace. Let the short pauses breathe.
+
+[0:00–0:07 | Show the Arzi home screen]
+Meet Arzi: a voice-first way to turn a pension problem into a clear grievance letter.
+
+[0:07–0:14 | Show the language choices; select English]
+Start in the language that feels most comfortable. Arzi supports Hindi, Tamil, and English.
+
+[0:14–0:26 | Show the microphone and speak or type the demo response]
+Describe what happened in your own words. Arzi listens, identifies the pension issue, and picks out details it can recognize.
+
+[0:26–0:38 | Show the questions and answer confirmations]
+It asks for missing information one step at a time. You can confirm or correct details, skip what you don’t know, or use the number keypad.
+
+[0:38–0:50 | Show the draft and paragraph readback]
+Before creating the letter, Arzi reads the draft back paragraph by paragraph so you can review and correct it.
+
+[0:50–1:02 | Show final confirmation, then the finished actions]
+After your final confirmation, download the PDF or open WhatsApp with a short message ready to share.
+
+[1:02–1:10 | Close on the Arzi logo or home screen]
+Your details stay on this device. Arzi helps prepare the letter; you decide when and where to submit it.
+
+END CARD
+Arzi — बोलिए, लिखवाइए
+Your voice. Your right.
+
+SCREEN RECORDING WALKTHROUGH
+1. Open the Arzi page in a desktop browser and start recording the browser window.
+2. Select English. Turn on the built-in demo input to simulate speech without a microphone.
+3. Enter: “My pension stopped in July. My name is Ravi. PPO number four five seven two. Bank is SBI Main. Phone 9876543210.”
+4. Follow the prompts and confirm the detected details. If asked for any missing detail, use a short fictional response.
+5. Open the letter, read through the paragraphs, correct one detail to demonstrate review, then complete final confirmation.
+6. Show the PDF download and WhatsApp share button. Do not send the WhatsApp message during the recording.
+7. End on the home screen or logo. Keep the recording between 60 and 90 seconds.
+
+DEMO SAFETY
+Use fictional sample information only. Do not include a real pension number, phone number, or bank account in the recording. The displayed sample values above are fictional and should not be submitted to any authority.
