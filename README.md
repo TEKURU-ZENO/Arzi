@@ -13,6 +13,16 @@ npm run dev
 
 Build and run unit tests with `npm run build` and `npm test`.
 
+## Run with Docker
+
+One command, no keys or environment variables needed.
+
+```sh
+docker compose up --build
+```
+
+Then open http://localhost:8080 in Chrome. The microphone works on localhost without HTTPS.
+
 ## Deploy to Netlify
 
 Import the repository as a Netlify project. The root `netlify.toml` configures `npm run build`, publishes `dist`, and rewrites SPA paths to `index.html`. No environment variables are needed.
