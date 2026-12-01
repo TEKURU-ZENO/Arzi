@@ -10,7 +10,7 @@ export function prefillFields(text:string):Fields{
  const ppoCue=text.match(/ppo|पीपीओ/i);if(ppoCue?.index!==undefined){const tail=text.slice(ppoCue.index+ppoCue[0].length).replace(/^\s*(?:number|no\.?|नंबर|எண்)?\s*/i,'');const value=parseDigits(trimNextField(tail));if(value.length>=4&&value.length<=12)fields.ppoNumber=value}
  const phoneCue=text.match(/phone|mobile|फोन|मोबाइल|தொலைபேசி/i);if(phoneCue?.index!==undefined){const tail=text.slice(phoneCue.index+phoneCue[0].length).replace(/^\s*(?:number|no\.?|नंबर|எண்)?\s*/i,'');const value=parseDigits(trimNextField(tail));if(value.length>=7&&value.length<=15)fields.phoneNumber=value}
  const name=text.match(/(?:my name is|pensioner(?:'s)? name is|नाम है|பெயர்)\s+([^,.;!?।]+)/iu);if(name)fields.pensionerName=trimNextField(name[1]);
- const bank=text.match(/(?:bank(?: and branch)?(?: name)?(?: is)?|branch(?: name)?(?: is)?|बैंक(?: और शाखा)?(?: का नाम)?(?: है)?|शाखा(?: का नाम)?(?: है)?|வங்கி(?: மற்றும் கிளை)?(?: பெயர்)?|கிளை(?: பெயர்)?)\s*[:,-]?\s*([^,.;!?।]+)/iu);if(bank)fields.bankAndBranch=trimNextField(bank[1],true);
+ const bank=text.match(/(?:bank(?: and branch)?(?: name)?(?: is)?|branch(?: name)?(?: is)?|बैंक(?: और शाखा)?(?: का नाम)?(?: है)?|शाखा(?: का नाम)?(?: है)?|வங்கி(?: மற்றும் கிளை)?(?: பெயர்)?|கிளை(?: பெயர்)?)\s*[:,-]?\s*([^,.;!?।]+)/iu);if(bank){const value=trimNextField(bank[1],true);if(value.length>1&&!/^(?:वाले|वाला|wale|wala|walo|log|लोग)|बोल|bol|kehte|कहते|ऑफिस|office|jao|जाओ/iu.test(value))fields.bankAndBranch=value}
  return fields;
 }
 export type State='LANG_SELECT'|'LISTEN_PROBLEM'|'CONFIRM_TYPE'|'ASK_FIELD'|'DRAFT'|'READBACK'|'FINAL_CONFIRM'|'DONE';
